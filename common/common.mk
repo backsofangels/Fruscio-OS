@@ -4,11 +4,10 @@
 # This file contains the software stack and properties shared by all 
 # Nosferatu OS devices. Hardware-specific HALs belong in platform common folders
 
-# --- OS Identity ---
-# Branding displayed in "About Phone" and system properties
-PRODUCT_BRAND           := Nosferatu
-PRODUCT_MANUFACTURER    := NosferatuProject
-PRODUCT_MODEL           := NosferatuOS-v1.0
+# Custom packages
+PRODUCT_PACKAGES += \
+    KOReader \
+    NosferatuLauncher 
 
 # --- Performance & Low-RAM Tuning ---
 # Global optimizations for devices with 1GB RAM or less
@@ -21,11 +20,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # Custom system props
 TARGET_DEVICE_SYS_PROPS += device/nosferatu/common/system.prop
-
-# ===== App customizations include + exclude + overrides ===== #
-PRODUCT_PACKAGES += \
-    KOReader \
-    NosferatuLauncher 
 
 PRODUCT_COPY_FILES += \
     vendor/nosferatu/configs/preferred-apps.xml:system/etc/preferred-apps.xml
