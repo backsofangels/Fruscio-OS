@@ -1,0 +1,5 @@
+type goldfish_device, dev_type, mlstrustedobject;
+allow appdomain goldfish_device:chr_file { rw_file_perms ioctl };
+allow platform_app goldfish_device:chr_file rw_file_perms;
+allow untrusted_app goldfish_device:chr_file { getattr read write ioctl };
+allow platform_app graphics_device:chr_file { read write };
