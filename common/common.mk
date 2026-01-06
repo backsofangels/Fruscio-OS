@@ -7,7 +7,8 @@
 # Custom packages
 PRODUCT_PACKAGES += \
     KOReader \
-    NosferatuLauncher 
+    NosferatuLauncher \
+    FBReader
 
 # --- Performance & Low-RAM Tuning ---
 # Global optimizations for devices with 1GB RAM or less
@@ -19,7 +20,10 @@ PRODUCT_PROPERTY_OVERRIDES += \
     persist.sys.force_highendgfx=false
 
 # Custom system props
+
 TARGET_DEVICE_SYS_PROPS += device/nosferatu/common/system.prop
 
 PRODUCT_COPY_FILES += \
-    vendor/nosferatu/configs/preferred-apps.xml:system/etc/preferred-apps.xml
+    vendor/nosferatu/configs/preferred-apps.xml:system/etc/preferred-apps.xml \
+
+DEVICE_PACKAGE_OVERLAYS += device/nosferatu/common/overlay
