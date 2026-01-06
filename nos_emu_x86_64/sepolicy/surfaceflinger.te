@@ -1,0 +1,3 @@
+allow surfaceflinger goldfish_device:chr_file { read write open ioctl };
+set_prop(surfaceflinger, qemu_gles_prop)
+get_prop(surfaceflinger, qemu_prop)

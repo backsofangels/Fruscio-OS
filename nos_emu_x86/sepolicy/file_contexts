@@ -1,0 +1,3 @@
+/dev/goldfish_pipe    u:object_r:goldfish_device:s0
+/dev/goldfish_sync    u:object_r:goldfish_device:s0
+/dev/block/vd.*       u:object_r:goldfish_device:s0

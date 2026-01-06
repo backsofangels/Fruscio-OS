@@ -12,6 +12,7 @@ include device/nosferatu/common/BoardConfig.mk
 LOCAL_PATH := $(call my-dir)
 
 # Architecture settings
+TARGET_CPU_VARIANT=generic
 TARGET_ARCH := x86_64
 TARGET_ARCH_VARIANT := x86_64
 TARGET_CPU_ABI := x86_64
@@ -23,13 +24,7 @@ TARGET_2ND_CPU_ABI := x86
 
 BOARD_SEPOLICY_DIRS := \
     system/sepolicy/private \
-    system/sepolicy/public
+    system/sepolicy/public \
+    device/nosferatu/nos_emu_x86_64/sepolicy
 
-# --- Partition Sizes (Standardized for Emulator) ---
-# Unified to 2GB to avoid "out of space" errors during build
-# TODO: eventually include custom partition sizes
-
-# BOARD_SYSTEMIMAGE_PARTITION_SIZE := 1073741824
-# BOARD_USERDATAIMAGE_PARTITION_SIZE := 576716800
-# BOARD_FLASH_BLOCK_SIZE := 512
 TARGET_USERIMAGES_SPARSE_EXT_DISABLED := true

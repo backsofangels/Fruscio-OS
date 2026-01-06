@@ -14,6 +14,18 @@ ro.nosferatu.display.version=NosferatuOS-v0.0.1-Alpha
 ro.config.nocheckin=1
 ro.com.google.clientidbase=android-nosferatu
 
+# Performance specific tweaks
+ro.config.no_shadows=true
+fw.max_users=1
+ro.sys.fw.bg_apps_limit=3
+config.disable_high_end_gfx=true
+
+# Dalvik
+pm.dexopt.install=speed-profile
+pm.dexopt.bg-dexopt=speed-profile
+dalvik.vm.image-dex2oat-filter=speed
+dalvik.vm.dex2oat-filter=speed
+
 # Display Density (160=MDPI, standard for x86_64 emulator)
 ro.sf.lcd_density=160
 

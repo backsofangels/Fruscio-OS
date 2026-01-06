@@ -1,0 +1,6 @@
+allow zygote property_socket:sock_file write;
+allow zygote init:unix_stream_socket connectto;
+get_prop(zygote, qemu_prop)
+get_prop(zygote, qemu_gles_prop)
+set_prop(zygote, qemu_prop)
+set_prop(zygote, qemu_gles_prop)

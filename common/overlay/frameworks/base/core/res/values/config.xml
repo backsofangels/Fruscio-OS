@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Disable telephony and SMS -->
+    <bool name="config_voice_capable">false</bool>
+    <bool name="config_sms_capable">false</bool>
+
+    <!-- Reduce wifi scan interval -->
+    <integer name="config_wifi_framework_scan_interval_ms">300000</integer>
+
+    <!-- Disable location features-->
+    <string-array name="config_locationProviderPackageNames" translatable="false"/>
+    <bool name="config_enableNetworkLocationCondition">false</bool>
+    <bool name="config_gps_enabled">false</bool>
+    <bool name="config_agps_enabled">false</bool>
+
+    <!-- Screen useless features -->
+    <integer name="config_shortAnimTime">0</integer>
+    <integer name="config_mediumAnimTime">0</integer>
+    <integer name="config_longAnimTime">0</integer>
+    <bool name="config_avoidGfxAccel">true</bool>
+
+    <!-- Disable multi window-->
+    <bool name="config_supportsMultiWindow">false</bool>
+
+    <!-- Power management -->
+    <bool name="config_automatic_brightness_available">false</bool>
+    <bool name="config_proximityCheckOnWake">false</bool>
+    <bool name="config_enableAutoPowerModes">true</bool>
+    <bool name="config_supportAutoRotation">false</bool>
+
+    <!-- Other stuff -->
+    <integer name="config_criticalModulesWeight">5</integer>
+    <bool name="config_enableWallpaperService">false</bool>
+    <integer name="config_multiuser_maximum_users">1</integer>
+    <integer name="config_lowBatteryWarningLevel">10</integer>
+    <bool name="config_battery_low_close_warning">true</bool>
+    <bool name="config_show_background_anr">false</bool>
+    <bool name="config_enablePrintServiceRecommendationService">false</bool>
+    <integer name="config_car_mode_kevent_mask">0</integer>
+    <integer name="config_doubleTapOnHomeBehavior">0</integer>
+    
+</resources>

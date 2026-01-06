@@ -1,0 +1,1 @@
+allow fsck goldfish_device:blk_file { getattr ioctl open read write };
