@@ -15,12 +15,6 @@ PRODUCT_MODEL := NosferatuOS-Emulator-x86
 PRODUCT_BRAND := Nosferatu
 PRODUCT_MANUFACTURER := NosferatuProject
 
-# Bypass SELinux policy conflicts during development
-BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
-SELINUX_IGNORE_NEVERALLOWS := true
-BOARD_SEPOLICY_OVERRIDE := true
-DONT_USE_SEPOLICY_CHECK := true
-
 PRODUCT_COPY_FILES += \
     device/nosferatu/nos_emu_x86/configs/default_permissions.xml:system/etc/default-permissions/nosferatu-permissions.xml
 
@@ -34,3 +28,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.isa.x86.variant=atom \
     dalvik.vm.isa.x86.features=default \
     ro.sf.lcd_density=160
+
+# Specific for emulator 
+PRODUCT_PACKAGES += \
+    libGLES_android \
+    vulkan.experimental.emulator
