@@ -25,5 +25,6 @@ TARGET_DEVICE_SYS_PROPS += device/nosferatu/common/system.prop
 
 PRODUCT_COPY_FILES += \
     vendor/nosferatu/configs/preferred-apps.xml:system/etc/preferred-apps.xml \
+    device/nosferatu/common/configs/default_permissions.xml:system/etc/default-permissions/nosferatu-permissions.xml
 
 DEVICE_PACKAGE_OVERLAYS += device/nosferatu/common/overlay
