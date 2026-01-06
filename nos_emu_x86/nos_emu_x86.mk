@@ -15,9 +15,6 @@ PRODUCT_MODEL := NosferatuOS-Emulator-x86
 PRODUCT_BRAND := Nosferatu
 PRODUCT_MANUFACTURER := NosferatuProject
 
-PRODUCT_COPY_FILES += \
-    device/nosferatu/nos_emu_x86/configs/default_permissions.xml:system/etc/default-permissions/nosferatu-permissions.xml
-
 PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.heapstartsize=8m \
     dalvik.vm.heapgrowthlimit=192m \
