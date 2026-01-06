@@ -19,6 +19,7 @@ TARGET_CPU_ABI := x86
 
 BOARD_SEPOLICY_DIRS := \
     system/sepolicy/private \
-    system/sepolicy/public
+    system/sepolicy/public \
+    device/nosferatu/nos_emu_x86/sepolicy
 
 TARGET_USERIMAGES_SPARSE_EXT_DISABLED := true

@@ -1,0 +1,3 @@
+allow cameraserver goldfish_device:chr_file { open read write };
+allow cameraserver rootfs:lnk_file getattr;
+get_prop(cameraserver, qemu_prop)
