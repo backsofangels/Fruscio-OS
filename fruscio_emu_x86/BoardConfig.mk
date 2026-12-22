@@ -1,14 +1,14 @@
 # =============================================================================
-# Nosferatu OS - x86 Emulator Hardware Configuration
+# Fruscio OS - x86 Emulator Hardware Configuration
 # =============================================================================
 
 # Include standard AOSP x86
 include build/target/board/generic_x86/BoardConfig.mk
 
 # Inherit shared hardware logic from the platform level
-include device/nosferatu/common/BoardConfig.mk
+include device/fruscio/common/BoardConfig.mk
 
-# Nosferatu Emulator x86 - Architecture Specifics
+# Fruscio Emulator x86 - Architecture Specifics
 LOCAL_PATH := $(call my-dir)
 
 # Architecture settings
@@ -20,6 +20,6 @@ TARGET_CPU_ABI := x86
 BOARD_SEPOLICY_DIRS := \
     system/sepolicy/private \
     system/sepolicy/public \
-    device/nosferatu/nos_emu_x86/sepolicy
+    device/fruscio/fruscio_emu_x86/sepolicy
 
 TARGET_USERIMAGES_SPARSE_EXT_DISABLED := true

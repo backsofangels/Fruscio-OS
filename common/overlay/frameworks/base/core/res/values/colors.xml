@@ -1,0 +1,4 @@
+<resources>
+    <color name="system_bar_background">#ffffffff</color>
+    <color name="status_bar_color">#ffffffff</color>
+</resources>
