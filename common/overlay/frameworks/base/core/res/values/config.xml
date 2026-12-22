@@ -37,5 +37,11 @@
     <bool name="config_enablePrintServiceRecommendationService">false</bool>
     <integer name="config_car_mode_kevent_mask">0</integer>
     <integer name="config_doubleTapOnHomeBehavior">0</integer>
+
+    <!-- UI/UX -->
+    <bool name="config_forceShowSystemBars">true</bool>
+    <bool name="config_enableTranslucentDecor">true</bool>
+    <bool name="config_showNavigationBar">true</bool>
+    <bool name="config_status_bar_can_be_opaque">true</bool>
     
 </resources>

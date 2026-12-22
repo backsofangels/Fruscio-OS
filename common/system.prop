@@ -1,18 +1,18 @@
 # ==========================================
-# Nosferatu OS - Global Identity (Nightly)
+# Fruscio OS - Global Identity (Nightly)
 # ==========================================
 
 # Displayed in Settings > About Phone
-ro.nosferatu.version=0.0.1-NIGHTLY
-ro.nosferatu.build.date=20260102
-ro.nosferatu.maintainer=backs
+ro.fruscio.version=0.0.1-NIGHTLY
+ro.fruscio.build.date=20260102
+ro.fruscio.maintainer=backs
 
 # Custom release string for the UI
-ro.nosferatu.display.version=NosferatuOS-v0.0.1-Alpha
+ro.fruscio.display.version=FruscioOS-v0.0.1-Alpha
 
 # Privacy & Global Tweaks
 ro.config.nocheckin=1
-ro.com.google.clientidbase=android-nosferatu
+ro.com.google.clientidbase=android-fruscio
 
 # Performance specific tweaks
 ro.config.no_shadows=true

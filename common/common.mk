@@ -1,14 +1,12 @@
 # =============================================================================
-# Nosferatu OS - Global Software Definition
+# Fruscio OS - Global Software Definition
 # =============================================================================
 # This file contains the software stack and properties shared by all 
-# Nosferatu OS devices. Hardware-specific HALs belong in platform common folders
+# Fruscio OS devices. Hardware-specific HALs belong in platform common folders
 
 # Custom packages
 PRODUCT_PACKAGES += \
-    KOReader \
-    NosferatuLauncher \
-    FBReader
+    Fruscio
 
 # --- Performance & Low-RAM Tuning ---
 # Global optimizations for devices with 1GB RAM or less
@@ -21,10 +19,9 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # Custom system props
 
-TARGET_DEVICE_SYS_PROPS += device/nosferatu/common/system.prop
+TARGET_DEVICE_SYS_PROPS += device/fruscio/common/system.prop
 
 PRODUCT_COPY_FILES += \
-    vendor/nosferatu/configs/preferred-apps.xml:system/etc/preferred-apps.xml \
-    device/nosferatu/common/configs/default_permissions.xml:system/etc/default-permissions/nosferatu-permissions.xml
+    device/fruscio/common/configs/default_permissions.xml:system/etc/default-permissions/fruscio-permissions.xml
 
-DEVICE_PACKAGE_OVERLAYS += device/nosferatu/common/overlay
+DEVICE_PACKAGE_OVERLAYS += device/fruscio/common/overlay

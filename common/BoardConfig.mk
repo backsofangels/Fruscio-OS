@@ -1,7 +1,7 @@
 # =============================================================================
-# NOSFERATU OS - GLOBAL BUILD & SECURITY CONFIGURATION
+# FRUSCIO OS - GLOBAL BUILD & SECURITY CONFIGURATION
 # =============================================================================
-# This file is inherited by ALL Nosferatu devices
+# This file is inherited by ALL Fruscio devices
 # It handles build optimizations, global security policies, and permission management.
 
 # -----------------------------------------------------------------------------
@@ -12,7 +12,7 @@
 BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 
 # UID/GID permission management
-TARGET_ANDROID_FILESYSTEM_CONFIG_H := device/nosferatu/common/android_filesystem_config.h
+TARGET_ANDROID_FILESYSTEM_CONFIG_H := device/fruscio/common/android_filesystem_config.h
 
 # -----------------------------------------------------------------------------
 # DEXPREOPT OPTIMIZATIONS (WSL2 / Hyper-V Compatible)
